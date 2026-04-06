@@ -1,0 +1,176 @@
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 0 !important;
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.about-box {
+    background-color: #ffffff;
+    border: 1px solid #e5ddd4;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(200, 112, 47, 0.06);
+}
+
+.about-box h3 {
+    margin-top: 0;
+    margin-bottom: 14px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 24px;
+    color: #c8702f;
+    border-bottom: 2px solid #f2e1d3;
+    padding-bottom: 8px;
+}
+
+.about-box p {
+    margin: 8px 0;
+    line-height: 1.7;
+}
+
+.info-list,
+.edu-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.info-list li {
+    background-color: #fbf8f4;
+    border: 1px solid #eee3d8;
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.info-list li span {
+    font-weight: 700;
+    color: #c8702f;
+}
+
+.edu-list li {
+    border-left: 3px solid #d48a54;
+    background-color: #fbf8f4;
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+}
+
+.edu-list li strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.edu-list li p {
+    margin: 2px 0;
+    color: #5e5953;
+}
+
+.bullet-list {
+    margin: 0;
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.bullet-list li {
+    margin-bottom: 8px;
+}
+
+.card h4 {
+    margin-top: 16px;
+    margin-bottom: 10px;
+    color: #c8702f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    border-left: 3px solid #c8702f;
+    padding-left: 12px;
+}
+
+.card h4:first-of-type {
+    margin-top: 0;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.skill-box {
+    border: 1px solid #e5ddd4;
+    border-radius: 10px;
+    background-color: #fbf8f4;
+    padding: 14px;
+}
+
+.skill-box h4 {
+    margin-top: 0;
+}
+
+.skill-list {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.skill-list li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.skill-list li span {
+    color: #c8702f;
+    font-weight: 700;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    border: 1px solid #e5ddd4;
+    border-radius: 10px;
+}
+
+.academic-table {
+    margin-top: 0;
+    min-width: 980px;
+}
+
+table,
+th,
+td {
+    border: 1px solid #e5ddd4;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #c8702f;
+    color: #ffffff;
+}
+
+.academic-table tbody tr:nth-child(even) {
+    background-color: #fbf8f4;
+}
+
+@media (max-width: 600px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}

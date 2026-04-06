@@ -1,0 +1,47 @@
+form label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dbcfc2;
+    background-color: #f7f3ee;
+    border-radius: 4px;
+}
+
+fieldset {
+    border: 1px solid #e5ddd4;
+    border-radius: 6px;
+    margin-top: 15px;
+    padding: 10px;
+}
+
+fieldset label {
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+.button-row {
+    margin-top: 15px;
+}
+
+button {
+    background-color: #c8702f;
+    color: #ffffff;
+    border: 1px solid #c8702f;
+    padding: 10px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+button:hover {
+    background-color: #b66326;
+}

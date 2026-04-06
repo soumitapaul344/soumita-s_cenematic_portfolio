@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soumita's Portfolio - Contact</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+    <header>
+        <h1>Soumita's Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Contact Form</h2>
+            <form action="#" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="message">Message / Feedback</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+
+                <fieldset>
+                    <legend>Select Interests</legend>
+                    <label><input type="checkbox" name="interests" value="Web Design"> Web Design</label>
+                    <label><input type="checkbox" name="interests" value="Programming"> Programming</label>
+                    <label><input type="checkbox" name="interests" value="Database"> Database</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Preferred Contact Method</legend>
+                    <label><input type="radio" name="contact_method" value="Email" checked> Email</label>
+                    <label><input type="radio" name="contact_method" value="Phone"> Phone</label>
+                </fieldset>
+
+                <label for="department">Department / Course</label>
+                <select id="department" name="department">
+                    <option value="">Select one</option>
+                    <option value="cse">Computer Science and Engineering</option>
+                    <option value="eee">Electrical and Electronic Engineering</option>
+                    <option value="bba">Business Administration</option>
+                    <option value="english">English</option>
+                </select>
+
+                <div class="button-row">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                    <button type="button" onclick="alert('Thank you for visiting my portfolio!')">Alert</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Soumita Paul Shama | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
