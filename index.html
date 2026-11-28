@@ -1,48 +1,319 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Soumita's Portfolio - Home</title>
-	<link rel="stylesheet" href="css/common.css">
-	<link rel="stylesheet" href="css/home.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soumita Paul Shama</title>
+<meta name="description" content="Soumita Paul Shama — full stack developer at HaorGrix and CSE researcher at Leading University working on GraphRAG poisoning security.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-	<header>
-		<h1>Soumita's Portfolio</h1>
-		<nav>
-			<ul>
-				<li><a href="index.html" class="active">Home</a></li>
-				<li><a href="about.html">About</a></li>
-				<li><a href="projects.html">Projects</a></li>
-				<li><a href="contact.html">Contact</a></li>
-			</ul>
-		</nav>
-	</header>
 
-	<main>
-		<section class="hero-section">
-			<div class="hero-content">
-				<p class="hero-label">Welcome to my portfolio</p>
-			<h2>I'm Soumita Paul Shama</h2>
-				<p class="intro-text">
-					A passionate Computer Science and Engineering student who loves building beautiful
-					web experiences and solving real-world problems through code.
-				</p>
-				<div class="cta-buttons">
-					<a href="projects.html" class="btn btn-primary">View Work</a>
-					<a href="contact.html" class="btn btn-secondary">Get in Touch</a>
-				</div>
-			</div>
+<!-- ===== Opening title sequence ===== -->
+<div id="intro" aria-hidden="true">
+  <div class="bar top"></div><div class="bar bottom"></div>
+  <div class="intro-inner">
+    <p class="mono small" id="introLine1">A LEADING UNIVERSITY × HAORGRIX PRODUCTION</p>
+    <h1 class="intro-title" id="introTitle">SOUMITA</h1>
+    <p class="mono small" id="introLine2">IN A SOFTWARE ENGINEERING STORY</p>
+  </div>
+  <button class="skip mono" id="skip">SKIP INTRO ▸</button>
+</div>
 
-			<div class="hero-photo-circle">
-			<img src="image/image.png" alt="Soumita profile photo" class="hero-photo">
-			</div>
-		</section>
-	</main>
+<!-- ===== Pull cord (theme) ===== -->
+<div class="cord" id="cord">
+  <svg class="cord-svg" width="40" height="260" aria-hidden="true">
+    <line id="cordLine" x1="20" y1="0" x2="20" y2="120"/>
+  </svg>
+  <button class="cord-knob" id="cordKnob" aria-label="Pull to switch light or dark theme" title="Pull me">
+    <span class="knob-core"></span>
+  </button>
+  <span class="cord-hint mono">PULL</span>
+</div>
 
-	<footer>
-		<p>&copy; 2026 Soumita Paul Shama | All Rights Reserved</p>
-	</footer>
+<!-- ===== HUD ===== -->
+<header class="hud">
+  <a href="#top" class="logo mono"><span class="rec"></span>SPS<span class="blink">_</span></a>
+  <nav class="mono">
+    <a href="#about">01 PROTAGONIST</a>
+    <a href="#research">02 RESEARCH</a>
+    <a href="#work">03 FILMOGRAPHY</a>
+    <a href="#arsenal">04 ARSENAL</a>
+    <a href="#record">05 RECORD</a>
+    <a href="#credits">06 CREDITS</a>
+  </nav>
+</header>
+<div class="timecode mono" aria-hidden="true"><span id="tc">00:00:00:00</span> <span class="dim">/ REEL 01</span></div>
+<div class="scrollbar" aria-hidden="true"><i id="scrollFill"></i></div>
+
+<main id="top">
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <canvas id="graph3d" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <p class="mono slug">EXT. SYLHET, BANGLADESH — NOW SHOWING</p>
+    <h1 class="display">
+      <span class="line">SOUMITA</span>
+      <span class="line outline">PAUL SHAMA</span>
+    </h1>
+    <p class="hero-role mono">
+      <span class="tag">FULL STACK DEVELOPER @ HAORGRIX</span>
+      <span class="tag">CSE · LEADING UNIVERSITY</span>
+      <span class="tag hot">GRAPHRAG SECURITY RESEARCHER</span>
+    </p>
+    <p class="hero-type mono">&gt; <span id="typed"></span><span class="caret">█</span></p>
+    <div class="hero-cta">
+      <a class="btn solid" href="#work">WATCH THE WORK ▸</a>
+      <a class="btn" href="#research">READ THE THESIS</a>
+    </div>
+  </div>
+  <div class="hero-meta mono">
+    <div><b>3.81</b><span>CGPA / 4.00</span></div>
+    <div><b>43</b><span>PAPERS REVIEWED</span></div>
+    <div><b>20+</b><span>REPOS SHIPPED</span></div>
+  </div>
+  <p class="drag-hint mono">⟲ DRAG THE GRAPH</p>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="scene">
+  <header class="scene-head">
+    <span class="scene-no">01</span>
+    <div>
+      <p class="mono slug">INT. LEADING UNIVERSITY — CSE DEPT. — DAY</p>
+      <h2 class="title">THE PROTAGONIST</h2>
+    </div>
+  </header>
+  <div class="about-grid">
+    <div class="about-text">
+      <p class="lead">A Computer Science &amp; Engineering student who ships production code by day and studies how knowledge graphs break by night.</p>
+      <p>I build scalable web and cross-platform applications, contribute to collaborative product development at <b>HaorGrix</b>, and explore intelligent systems, compiler workflows and the security of AI retrieval pipelines. I like structured thinking, clean engineering workflows, and problems that need both.</p>
+      <p>I like owning the whole arc, from development to deployment. Building products. Solving problems. Creating real business impact.</p>
+      <p class="mono dim">Currently: 4th year, 2nd semester · open to internships, remote roles &amp; graduate research.</p>
+
+      <div class="facts mono">
+        <div><b>01</b><span>live product a client runs daily</span></div>
+        <div><b>04</b><span>HaorGrix repos contributed to</span></div>
+        <div><b>43</b><span>papers in thesis review</span></div>
+        <div><b>3.81</b><span>CGPA, still climbing</span></div>
+      </div>
+
+      <div class="feed mono" aria-live="polite">
+        <div class="feed-head"><span class="rec"></span> LIVE FEED <span class="dim">· github.com/soumitapaul344</span><span class="feed-clock" id="feedClock"></span></div>
+        <ol id="feedList"><li class="dim">connecting to github…</li></ol>
+      </div>
+    </div>
+    <div class="dossier mono">
+      <div class="dossier-head">CHARACTER FILE // #087</div>
+      <figure class="castshot" id="castshot">
+        <img src="assets/me.jpg" alt="Portrait of Soumita Paul Shama" width="900" height="1125" loading="lazy">
+        <span class="scan" aria-hidden="true"></span>
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        <figcaption class="slate">
+          <span>SCENE 01</span><span>TAKE 087</span><span class="match" id="matchTxt">IDENTITY · SCANNING</span>
+        </figcaption>
+      </figure>
+      <dl>
+        <dt>NAME</dt><dd>Soumita Paul Shama</dd>
+        <dt>ROLE</dt><dd>Full Stack Developer</dd>
+        <dt>BASE</dt><dd>Sylhet, Bangladesh</dd>
+        <dt>STUDIO</dt><dd>HaorGrix</dd>
+        <dt>ACADEMY</dt><dd>Leading University</dd>
+        <dt>CGPA</dt><dd>3.81 / 4.00</dd>
+        <dt>LANG</dt><dd>Bengali · English</dd>
+        <dt>STATUS</dt><dd class="ok">● AVAILABLE</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="focus-strip mono" aria-label="Current focus">
+    <div class="marquee"><span>FULL STACK WEB ✦ FLUTTER CROSS-PLATFORM ✦ AI-ASSISTED SOFTWARE ✦ GRAPHRAG SECURITY ✦ COMPILER DESIGN ✦ FUZZY LOGIC ✦ CLEAN ENGINEERING WORKFLOWS ✦&nbsp;</span><span>FULL STACK WEB ✦ FLUTTER CROSS-PLATFORM ✦ AI-ASSISTED SOFTWARE ✦ GRAPHRAG SECURITY ✦ COMPILER DESIGN ✦ FUZZY LOGIC ✦ CLEAN ENGINEERING WORKFLOWS ✦&nbsp;</span></div>
+  </div>
+</section>
+
+<!-- ===== RESEARCH ===== -->
+<section id="research" class="scene">
+  <header class="scene-head">
+    <span class="scene-no">02</span>
+    <div>
+      <p class="mono slug">INT. RESEARCH LAB — NIGHT — THE PLOT TWIST</p>
+      <h2 class="title">THE RESEARCH</h2>
+    </div>
+  </header>
+  <div class="paper">
+    <p class="mono kicker"><span class="wip">● IN PRODUCTION</span> B.SC. THESIS · CSE, LEADING UNIVERSITY · 2026</p>
+    <h3 class="paper-title">A Systematic Analysis and Benchmark Framework for Relation-Level Poisoning Attacks and Defenses in Cross-Architecture Graph-Based RAG</h3>
+    <p class="mono dim">S. D. Shachin · S. Sarker · <b class="me">S. P. Shama</b> · supervised by Prithwiraj Bhattacharjee, Assistant Professor</p>
+    <div class="paper-grid">
+      <div>
+        <p><b>The logline.</b> Graph-based RAG turns a text corpus into a knowledge graph before an LLM answers. That graph is an editable attack surface: a few fluent edits to the source text can plant false relations that silently corrupt answers.</p>
+        <p><b>The open question.</b> Almost every published attack was measured on one system. If the <i>same poisoned corpus</i> hits GraphRAG, LightRAG and HippoRAG 2, does the attack transfer — and if not, which part of the architecture stopped it?</p>
+        <p><b>What we're building.</b> A shared benchmark on HotpotQA: three existing attacks (TKPA, GraphPoisoning, LogicPoisoning) at 1% and 5% budgets, run through all three architectures with matched model settings. We trace every success or failure to graph structure — degree, betweenness, PageRank, communities — then use those weaknesses to propose a new attack and an architecture-independent defense.</p>
+      </div>
+      <div class="stats mono">
+        <div class="stat"><b data-count="43">0</b><span>papers in our companion systematic review</span></div>
+        <div class="stat"><b data-count="18">0</b><span>poisoned configurations + 3 clean baselines</span></div>
+        <div class="stat"><b data-count="238">0</b><span>HotpotQA documents in the pilot corpus</span></div>
+        <div class="stat"><b data-count="4">0</b><span>research questions, attack → defense</span></div>
+      </div>
+    </div>
+    <div class="stages mono" aria-label="Thesis progress">
+      <div class="stage done"><b>✓</b><span>LIT REVIEW</span><small>43 papers</small></div>
+      <div class="stage now"><b>A</b><span>CLEAN BASELINES</span><small>corpus ready · GraphRAG set up</small></div>
+      <div class="stage"><b>B</b><span>POISONED RUNS</span><small>3 attacks × 2 budgets</small></div>
+      <div class="stage"><b>C</b><span>TRANSFERABILITY</span><small>shared metrics</small></div>
+      <div class="stage"><b>D</b><span>MECHANISM</span><small>graph + retrieval</small></div>
+      <div class="stage"><b>E</b><span>NEW ATTACK + DEFENSE</span><small>data-driven</small></div>
+      <div class="stage"><b>F</b><span>DEFENSE EVAL</span><small>with / without</small></div>
+    </div>
+  </div>
+
+  <div class="lab">
+    <div class="lab-bar mono">
+      <span>POISON_SIM.exe</span>
+      <div class="arch-tabs" role="tablist">
+        <button class="on" data-arch="graphrag" role="tab">GraphRAG</button>
+        <button data-arch="lightrag" role="tab">LightRAG</button>
+        <button data-arch="hipporag" role="tab">HippoRAG 2</button>
+      </div>
+      <button class="lab-reset" id="labReset">RESET</button>
+    </div>
+    <div class="lab-body">
+      <canvas id="lab" aria-label="Interactive knowledge-graph poisoning illustration"></canvas>
+      <aside class="lab-side mono">
+        <p class="dim">CLICK ANY NODE TO INJECT A FALSE RELATION.</p>
+        <div class="meter"><span>CONTAMINATED CONTEXT</span><b id="labPct">0%</b><div class="meter-bar"><i id="labBar"></i></div></div>
+        <p id="labNote" class="lab-note">GraphRAG clusters the graph once at index time (Leiden communities). Poison in a hub spreads to its whole community — for every query.</p>
+        <p class="tiny dim">Illustrative toy model of each retrieval mechanism, not results — the real experiments are still running. Measuring this for real is what the thesis does.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WORK ===== -->
+<section id="work" class="scene">
+  <header class="scene-head">
+    <span class="scene-no">03</span>
+    <div>
+      <p class="mono slug">MONTAGE — SELECTED WORKS — VARIOUS LOCATIONS</p>
+      <h2 class="title">FILMOGRAPHY</h2>
+    </div>
+  </header>
+
+  <div class="premiere">
+    <div class="premiere-info">
+      <p class="mono kicker">★ WORLD PREMIERE — LIVE IN PRODUCTION</p>
+      <h3 class="premiere-title">SKIN THEORY</h3>
+      <p class="mono dim">E-COMMERCE · SKINCARE · BANGLADESH</p>
+      <p class="premiere-quote">I built and shipped this product end to end, from development to deployment. A real client now runs their business on it every day.</p>
+      <p>A live K- and J-beauty storefront delivering across Bangladesh: category browsing, filterable shop, deals, shop-by-concern, a morning/evening ritual guide, a journal and customer care.</p>
+      <p class="mono tiny dim">PICK A PAGE ABOVE THE SCREEN, THEN SCROLL INSIDE IT ↓</p>
+      <a class="btn solid" href="https://www.skintheorybd.shop/" target="_blank" rel="noopener">OPEN LIVE SITE ↗</a>
+    </div>
+    <div class="browser">
+      <div class="browser-bar mono"><i></i><i></i><i></i><span class="url" id="browserUrl">🔒 skintheorybd.shop/</span><span class="live">● LIVE</span></div>
+      <div class="browser-tabs mono" role="tablist" aria-label="Skin Theory pages">
+        <button class="on" data-shot="st-home.jpg" data-path="/">HOME</button>
+        <button data-shot="st-shop.jpg" data-path="/shop">SHOP</button>
+        <button data-shot="st-offers.jpg" data-path="/offers">OFFERS</button>
+        <button data-shot="st-journal.jpg" data-path="/journal">JOURNAL</button>
+        <button data-shot="st-contact.jpg" data-path="/contact">CONTACT</button>
+      </div>
+      <div class="browser-view" id="browserView" tabindex="0" aria-label="Scrollable preview of the Skin Theory website">
+        <img id="browserShot" src="assets/showcase/st-home.jpg" alt="Capture of the Skin Theory website page" loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <div class="filter mono" role="group" aria-label="Filter projects">
+    <button class="on" data-f="all">ALL</button>
+    <button data-f="studio">@ HAORGRIX</button>
+    <button data-f="web">WEB</button>
+    <button data-f="mobile">MOBILE</button>
+    <button data-f="systems">SYSTEMS &amp; AI</button>
+  </div>
+
+  <div class="reel" id="reel">
+    <!-- cards injected by JS -->
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="arsenal" class="scene">
+  <header class="scene-head">
+    <span class="scene-no">04</span>
+    <div>
+      <p class="mono slug">INT. CONTROL ROOM — THE GEAR-UP SCENE</p>
+      <h2 class="title">ARSENAL</h2>
+    </div>
+  </header>
+  <div class="arsenal">
+    <div class="term mono">
+      <div class="term-bar"><i></i><i></i><i></i><span>~/soumita $ stack --list</span></div>
+      <pre id="termOut"></pre>
+    </div>
+    <div class="skill-cols mono">
+      <div><h4>LANGUAGES</h4><ul><li>Python</li><li>Java</li><li>C++</li><li>C</li><li>Dart</li><li>JavaScript</li><li>TypeScript</li></ul></div>
+      <div><h4>BUILD</h4><ul><li>Flutter</li><li>Next.js / React</li><li>REST APIs</li><li>SQL &amp; PostgreSQL</li><li>HTML / CSS</li><li>Arduino / IoT</li></ul></div>
+      <div><h4>CORE CS</h4><ul><li>Data Structures &amp; Algorithms</li><li>Compiler Design</li><li>Software Engineering</li><li>Operating Systems</li><li>Computer Architecture</li><li>AI &amp; ML Fundamentals</li></ul></div>
+      <div><h4>TOOLS &amp; CRAFT</h4><ul><li>Git &amp; GitHub flow</li><li>VS Code</li><li>IntelliJ IDEA</li><li>Android Studio</li><li>Code review</li><li>Technical writing</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RECORD ===== -->
+<section id="record" class="scene">
+  <header class="scene-head">
+    <span class="scene-no">05</span>
+    <div>
+      <p class="mono slug">FLASHBACK — THE ORIGIN STORY</p>
+      <h2 class="title">THE RECORD</h2>
+    </div>
+  </header>
+  <div class="record">
+    <ol class="timeline mono">
+      <li><span class="yr">NOW</span><div><b>Full Stack Developer — HaorGrix</b><p>Frontend &amp; backend features, feature delivery, code review, debugging and reliability work in a startup team.</p></div></li>
+      <li><span class="yr">NOW</span><div><b>B.Sc. CSE — Leading University</b><p>4th year, 2nd semester · CGPA 3.81 / 4.00 · Thesis on GraphRAG poisoning.</p></div></li>
+      <li><span class="yr">2021</span><div><b>HSC — Scholars Home Shahi Eidgah</b><p>GPA 5.00 / 5.00</p></div></li>
+      <li><span class="yr">2019</span><div><b>SSC — B.K.G.C Govt. Girls' High School</b><p>GPA 4.89 / 5.00</p></div></li>
+    </ol>
+    <div class="chart">
+      <p class="mono kicker">SEMESTER GPA — BOX OFFICE</p>
+      <div class="bars" id="bars"></div>
+      <p class="mono tiny dim">Axis starts at 3.50 to show the spread. Hover a bar for the courses.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CREDITS ===== -->
+<section id="credits" class="credits">
+  <div class="credits-roll mono">
+    <p class="role">DIRECTED, WRITTEN &amp; ENGINEERED BY</p>
+    <p class="name">SOUMITA PAUL SHAMA</p>
+    <p class="role">FULL STACK DEVELOPMENT</p><p class="who">HaorGrix</p>
+    <p class="role">RESEARCH</p><p class="who">Leading University · Dept. of CSE</p>
+    <p class="role">FILMED ON LOCATION IN</p><p class="who">Sylhet, Bangladesh</p>
+  </div>
+  <h2 class="display end">LET'S BUILD<br><span class="outline">THE SEQUEL.</span></h2>
+  <div class="contact mono">
+    <a class="btn solid" href="mailto:soumitapaul344@gmail.com">soumitapaul344@gmail.com ▸</a>
+    <a class="btn" href="https://github.com/HaorGrix" target="_blank" rel="noopener">HAORGRIX</a>
+  </div>
+  <div class="socials" aria-label="Social links">
+    <a href="mailto:soumitapaul344@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg></a>
+    <a href="https://github.com/soumitapaul344" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+    <a class="pending" href="#" aria-label="LinkedIn (coming soon)" title="LinkedIn — coming soon" data-linkedin><svg viewBox="0 0 24 24"><path d="M4 9h4v11H4z M6 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z M10 9h4v1.6c.6-1 1.8-1.8 3.5-1.8 3 0 3.5 2 3.5 4.6V20h-4v-5.6c0-1.3 0-2.6-1.7-2.6S14 13 14 14.3V20h-4z"/></svg></a>
+    <a href="https://www.instagram.com/__sforsoumita__" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z M12 8.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7z M17 6.8v.1"/></svg></a>
+    <a href="https://www.facebook.com/share/1ABbF5hquT/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V6.8c0-.6.4-.8.9-.8H15z"/></svg></a>
+  </div>
+  <p class="mono tiny dim fin">THE END? — NO. TO BE CONTINUED. © 2026 SOUMITA PAUL SHAMA</p>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="assets/main.js"></script>
 </body>
 </html>
